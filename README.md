@@ -275,10 +275,10 @@ Your own tracker: add it to the whitelist from the phone UI. That also clears it
 ### Smart glasses and wearables
 
 Meta Ray-Ban, Snap Spectacles, Xreal, Vuzix and others are recognised by name or OUI and marked
-`[LASIT]`. The mark does not raise a level. Oura, Polar, Suunto, Garmin and others show up under
+`[GLASSES]`. The mark does not raise a level. Oura, Polar, Suunto, Garmin and others show up under
 the manufacturer name.
 
-**Coming, not coded yet:** the period and waypoint model (`V8_HÄLYTYS.txt` section 9, Finnish).
+**Coming, not coded yet:** the period and waypoint model (`V8_ALARM.txt` section 9).
 
 ---
 
