@@ -7,11 +7,6 @@ No phone is needed during the trip. You connect a phone only afterwards, to read
 
 Sketch: `AFOSCA_C6_LCD147_EN.ino` (the only `.ino` in this folder).
 
-This is the English twin of `D:\CURSOR\AFOSCA_C6_LCD147`. The firmware is identical; only the
-display texts, Serial messages and phone pages are in English. Both folders are built and
-flashed the same way, and both write the same file formats to the card. Keep code changes in
-one folder and port them to the other, so the two stay in step.
-
 ---
 
 ## 1. Hardware
