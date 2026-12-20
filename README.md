@@ -7,6 +7,8 @@ No phone is needed during the trip. You connect a phone only afterwards, to read
 
 Sketch: `AFOSCA_C6_LCD147_EN.ino` (the only `.ino` in this folder).
 
+Video: https://youtube.com/shorts/kDUoexGohcc?si=DKfr9LG4SeLxb38b
+
 ---
 
 ## 1. Hardware
