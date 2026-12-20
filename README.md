@@ -1,6 +1,6 @@
 # AFOSCA C6-LCD147
 
-Pocket-sized follower detector for the Waveshare **ESP32-C6-Touch-LCD-1.47** board (ESP32-C5 for 5G can be used aswell whit some pin changes!!!).
+Tiny pocket-sized follower detector for the Waveshare **ESP32-C6-Touch-LCD-1.47** board (ESP32-C5 for 5G can be used aswell whit some pin changes!!!).
 The device listens continuously to 2.4 GHz WiFi and BLE, locates every hit with a GPS module,
 writes everything to the onboard SD card and shows status and alarms on its own display.
 No phone is needed during the trip. You connect a phone only afterwards, to read the log.
