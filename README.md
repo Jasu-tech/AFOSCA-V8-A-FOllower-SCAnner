@@ -5,7 +5,7 @@ The device listens continuously to 2.4 GHz (5GHz) WiFi and BLE, locates every hi
 writes everything to the onboard SD card and shows status and alarms on its own display.
 No phone is needed during the trip. You connect a phone only afterwards, to read the log.
 
-Sketch: `AFOSCA_C6_LCD147_EN.ino` (the only `.ino` in this folder).
+Sketch: `AFOSCA_C6_LCD147_EN.ino` (Coding by AI, my idea!).
 
 Video: https://youtube.com/shorts/kDUoexGohcc?si=DKfr9LG4SeLxb38b
 
